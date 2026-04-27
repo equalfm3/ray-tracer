@@ -276,7 +276,7 @@ ray-tracer/
 ├── scenes/
 │   └── cornell_box.json
 ├── configs/
-├── notebooks/
+│   └── render_settings.yaml
 ├── requirements.txt
 ├── .gitignore
 └── README.md

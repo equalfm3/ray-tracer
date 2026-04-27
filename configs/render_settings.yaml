@@ -1,0 +1,38 @@
+# Render quality presets
+presets:
+  preview:
+    width: 200
+    height: 150
+    samples_per_pixel: 4
+    max_depth: 10
+
+  medium:
+    width: 800
+    height: 600
+    samples_per_pixel: 64
+    max_depth: 50
+
+  high:
+    width: 1920
+    height: 1080
+    samples_per_pixel: 256
+    max_depth: 50
+
+  production:
+    width: 3840
+    height: 2160
+    samples_per_pixel: 1024
+    max_depth: 100
+
+# BVH construction
+bvh:
+  max_leaf_size: 4
+  sah_bins: 12
+  traversal_cost: 1.0
+  intersection_cost: 1.0
+
+# Tone mapping
+tone_mapping:
+  method: reinhard  # reinhard | none
+  gamma: 2.2
+  exposure: 1.0
